@@ -1,43 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130">
   <defs>
-    
-    <linearGradient id="goldFace" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFF566" />
-      <stop offset="48%" stop-color="#FFD000" />
-      <stop offset="52%" stop-color="#F5B800" />
-      <stop offset="100%" stop-color="#FFE63B" />
+    <linearGradient id="blueMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#66c2ff" />
+      <stop offset="45%" stop-color="#0077cc" />
+      <stop offset="52%" stop-color="#003d7a" />
+      <stop offset="100%" stop-color="#33a1fd" />
     </linearGradient>
-
-    
-    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF9A6" />
-      <stop offset="50%" stop-color="#E6AC00" />
-      <stop offset="100%" stop-color="#FFF275" />
-    </linearGradient>
-
-    
-    <linearGradient id="goldExtrude" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#B88200" />
-      <stop offset="100%" stop-color="#5C3E00" />
-    </linearGradient>
-
-    
-    <filter id="strongShadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.85" />
+    <filter id="bevelShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1" flood-color="#001f3f" flood-opacity="0.45" />
     </filter>
   </defs>
-
-  
-  <g filter="url(#strongShadow)" font-family="&#39;Arial Black&#39;, &#39;Impact&#39;, sans-serif" font-weight="900" font-size="104" letter-spacing="3" text-anchor="middle" stroke-linejoin="round">
-    <text x="256" y="294" fill="#4A3200" stroke="#4A3200" stroke-width="5">MATRIX</text>
-    <text x="256" y="291" fill="#6E4B00" stroke="#6E4B00" stroke-width="5">MATRIX</text>
-    <text x="256" y="288" fill="#8F6300" stroke="#8F6300" stroke-width="5">MATRIX</text>
-    <text x="256" y="285" fill="#B37D00" stroke="#B37D00" stroke-width="5">MATRIX</text>
-    <text x="256" y="282" fill="#D49700" stroke="#D49700" stroke-width="4.5">MATRIX</text>
-  </g>
-
-  
-  <g font-family="&#39;Arial Black&#39;, &#39;Impact&#39;, sans-serif" font-weight="900" font-size="104" letter-spacing="3" text-anchor="middle" stroke-linejoin="round">
-    <text x="256" y="279" fill="url(#goldFace)" stroke="url(#goldRim)" stroke-width="3">MATRIX</text>
-  </g>
+  <text x="65" y="74" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="27" letter-spacing="1.5" text-anchor="middle" fill="url(#blueMetal)" stroke="#004c99" stroke-width="0.6" filter="url(#bevelShadow)">MATRIX</text>
 </svg>
